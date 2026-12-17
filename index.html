@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123c35">
+  <meta name="description" content="হিলফুল ফুযুল ভুকশিমইল দক্ষিণ চক জামে মসজিদ ইসলামি যুব কমিটি">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>হিলফুল ফুযুল ইসলামি যুব কমিটি</title>
+</head>
+<body>
+  <header class="hero">
+    <div class="crescent">☪</div>
+    <p class="eyebrow">ভুকশিমইল দক্ষিণ চক জামে মসজিদ</p>
+    <h1>হিলফুল ফুযুল</h1>
+    <h2>ইসলামি যুব কমিটি</h2>
+    <p class="tagline">মানবসেবা • ঐক্য • সহযোগিতা</p>
+  </header>
+
+  <main>
+    <section class="welcome card">
+      <p class="eyebrow dark">আমাদের সংগঠন</p>
+      <h3>মানবতার সেবায় একসাথে</h3>
+      <p>সদস্যদের পরিচিতি, সংগঠনের কার্যক্রম এবং অনুদানের তথ্য এক জায়গায়।</p>
+    </section>
+
+    <section class="tiles" aria-label="সেবাসমূহ">
+      <button class="tile" data-target="members"><span>👥</span>সদস্য পরিচিতি</button>
+      <button class="tile" data-target="donate"><span>🤲</span>অনুদান দিন</button>
+      <button class="tile" data-target="notices"><span>📢</span>নোটিশ</button>
+      <button class="tile" data-target="admin"><span>🔐</span>অ্যাডমিন</button>
+    </section>
+
+    <section id="members" class="card panel hidden">
+      <h3>সদস্য পরিচিতি</h3>
+      <p class="muted">এই নমুনায় শুধু প্রদর্শনের জন্য উদাহরণ দেখানো হয়েছে। বাস্তব সদস্যের তথ্য এখনো যোগ করা হয়নি।</p>
+      <div class="member"><div class="avatar">স</div><div><strong>সদস্যের নাম এখানে</strong><small>সদস্য পরিচিতি</small></div></div>
+      <p class="privacy">🔒 ঠিকানা, ফোন নম্বর ও রক্তের গ্রুপ শুধু অনুমোদিত অ্যাডমিনদের জন্য সংরক্ষিত থাকবে।</p>
+    </section>
+
+    <section id="donate" class="card panel hidden">
+      <h3>অনুদান প্রদান</h3>
+      <p>অনুদান গ্রহণের ব্যাংক বা মোবাইল ফাইন্যান্সিয়াল সার্ভিসের তথ্য কমিটি যাচাই করে এখানে যুক্ত করবে।</p>
+      <div class="notice">এখনো কোনো পেমেন্ট অ্যাকাউন্ট বা QR কোড সংযুক্ত করা হয়নি। যাচাই না করা নম্বরে টাকা পাঠাবেন না।</div>
+      <button class="primary" id="donateInfo">অনুদানের তথ্য জানতে যোগাযোগ করুন</button>
+    </section>
+
+    <section id="notices" class="card panel hidden">
+      <h3>নোটিশ বোর্ড</h3>
+      <p>এখনো কোনো নোটিশ প্রকাশ করা হয়নি।</p>
+    </section>
+
+    <section id="admin" class="card panel hidden">
+      <h3>অ্যাডমিন প্রবেশ</h3>
+      <p class="muted">এটি শুধু ডিজাইন প্রিভিউ। বাস্তব অ্যাডমিন লগইন চালু করতে নিরাপদ সার্ভার ও Firebase সংযোগ প্রয়োজন।</p>
+      <label>ইমেইল <input type="email" placeholder="admin@example.com" disabled></label>
+      <label>পাসওয়ার্ড <input type="password" placeholder="••••••••" disabled></label>
+      <button class="primary" disabled>লগইন (এখনো চালু নয়)</button>
+    </section>
+
+    <section class="card steps">
+      <h3>অ্যাপটি iPhone-এ রাখুন</h3>
+      <ol>
+        <li>Safari-তে প্রকাশিত ওয়েব অ্যাপের ঠিকানা খুলুন।</li>
+        <li>নিচের Share চিহ্নে চাপ দিন।</li>
+        <li><b>Add to Home Screen</b> নির্বাচন করুন।</li>
+        <li><b>Add</b> চাপলে আইকনটি Home Screen-এ দেখা যাবে।</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>© হিলফুল ফুযুল ভুকশিমইল দক্ষিণ চক জামে মসজিদ ইসলামি যুব কমিটি</footer>
+  <script src="app.js"></script>
+</body>
+</html>
