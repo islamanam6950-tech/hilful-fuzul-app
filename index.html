@@ -53,12 +53,34 @@
     </section>
 
     <section id="admin" class="card panel hidden">
-      <h3>অ্যাডমিন প্রবেশ</h3>
-      <p class="muted">এটি শুধু ডিজাইন প্রিভিউ। বাস্তব অ্যাডমিন লগইন চালু করতে নিরাপদ সার্ভার ও Firebase সংযোগ প্রয়োজন।</p>
-      <label>ইমেইল <input type="email" placeholder="admin@example.com" disabled></label>
-      <label>পাসওয়ার্ড <input type="password" placeholder="••••••••" disabled></label>
-      <button class="primary" disabled>লগইন (এখনো চালু নয়)</button>
-    </section>
+
+  <h3>অ্যাডমিন প্রবেশ</h3>
+
+  <p class="muted">অনুমোদিত অ্যাডমিন ইমেইল ও পাসওয়ার্ড দিয়ে প্রবেশ করুন।</p>
+
+  <form id="adminLoginForm">
+
+    <label>ইমেইল
+
+      <input id="adminEmail" type="email" placeholder="আপনার ইমেইল" required>
+
+    </label>
+
+    <label>পাসওয়ার্ড
+
+      <input id="adminPassword" type="password" placeholder="পাসওয়ার্ড" required>
+
+    </label>
+
+    <button class="primary" type="submit">লগইন</button>
+
+  </form>
+
+  <p id="loginMessage" aria-live="polite"></p>
+
+  <button id="adminLogout" class="primary" hidden>লগআউট</button>
+
+</section>
 
     <section class="card steps">
       <h3>অ্যাপটি iPhone-এ রাখুন</h3>
